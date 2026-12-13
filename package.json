@@ -25,6 +25,7 @@
     ],
     "displayName": "//GRID",
     "enableMultiJS": true,
+    "manifestVersion": 2,
     "messageKeys": [
       "GLANCE_DURATION_SEC",
       "WEATHER_ENABLE",
@@ -70,11 +71,34 @@
       "emery",
       "flint"
     ],
+    "usesPermissions": [
+      {
+        "name": "Location",
+        "reason": "To show the local weather forecast",
+        "required": false
+      },
+      {
+        "name": "Internet",
+        "parameters": {
+          "domains": [
+            "api.open-meteo.com",
+            "api.met.no"
+          ]
+        },
+        "reason": "To retrieve weather forecasts",
+        "required": false
+      },
+      {
+        "name": "Health",
+        "reason": "To display daily activity, heart rate and sleep",
+        "required": false
+      }
+    ],
     "uuid": "161423e4-0785-433d-b24a-bc2d4fd121f2",
     "watchapp": {
       "watchface": true
     }
   },
-  "version": "2.8.0",
+  "version": "2.8.1",
   "license": "GPL-2.0-only"
 }
